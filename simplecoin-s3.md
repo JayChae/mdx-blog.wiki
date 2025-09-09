@@ -6,3 +6,5 @@ simplecoin s3
 <img width="" height="" alt="체인" src="https://github.com/user-attachments/assets/27be6839-a5ae-4856-8f45-f6fb763b3592" />
 
 <img width="4031" height="1370" alt="블록체인" src="https://github.com/user-attachments/assets/941afa2b-fc63-4c3a-912f-a897cd0ee0e9" />
+
+<img width="850" height="515" alt="fork" src="https://github.com/user-attachments/assets/10d8c392-2077-462c-b6c6-f389941e6f84" />
