@@ -14,3 +14,4 @@ simplecoin s3
 
 <img width="1393" height="1155" alt="image" src="https://github.com/user-attachments/assets/3e2e70f1-01d9-47c3-94e8-66d7590e9e7a" />
 <img width="2225" height="1464" alt="image" src="https://github.com/user-attachments/assets/01b1cf11-36f4-4000-b772-ddd9807386d5" />
+<img width="831" height="375" alt="Cumulative_difficulties" src="https://github.com/user-attachments/assets/4fc56fad-464d-42c5-91b2-308505c039f3" />
