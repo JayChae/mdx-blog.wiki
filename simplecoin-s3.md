@@ -10,3 +10,6 @@ simplecoin s3
 <img width="850" height="515" alt="fork" src="https://github.com/user-attachments/assets/10d8c392-2077-462c-b6c6-f389941e6f84" />
 
 <img width="2381" height="1259" alt="network" src="https://github.com/user-attachments/assets/02a58422-76b7-4fe1-92dc-4b438e4c54ad" />
+
+
+<img width="1393" height="1155" alt="image" src="https://github.com/user-attachments/assets/b753133d-044e-47f0-a048-5b0e63f46de3" />
