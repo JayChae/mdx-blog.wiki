@@ -1,3 +1,3 @@
 simplecoin s3
 
-<img width="" height="" alt="블록" src="https://github.com/user-attachments/assets/6c1fd315-58a1-4a10-8083-f923a17c0d5d" />
+<img width="624" height="366" alt="image" src="https://github.com/user-attachments/assets/e9af0399-2883-4af5-98e6-a65939187d53" />
