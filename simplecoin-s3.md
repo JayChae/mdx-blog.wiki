@@ -13,3 +13,4 @@ simplecoin s3
 
 
 <img width="1393" height="1155" alt="image" src="https://github.com/user-attachments/assets/b753133d-044e-47f0-a048-5b0e63f46de3" />
+<img width="2225" height="1464" alt="image" src="https://github.com/user-attachments/assets/01b1cf11-36f4-4000-b772-ddd9807386d5" />
